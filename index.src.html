@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>이전수당 — 제2차 공공기관 지방이전 정착지원 계산기 (월 최대 90만·2년 2,510만)</title>
+<meta name="description" content="제2차 공공기관 지방이전(2026-12-23 국토교통부 발표) 정착지원 계산기. 이전 권역·이사 형태·이사비 실비 3개만 고르면 이주수당(월 20만)·조기이전수당(월 25~50만)·원거리 이전수당(월 10~20만) 24개월 누적과 이사비 350만 상한, 1차 630만 대비 배수, 지방 주택 취득세 감면(85㎡ 이하 면제·102㎡ 75%·135㎡ 62.5%)까지 바로 계산. 확인일 2026-12-25.">
+<link rel="canonical" href="__SITE_URL__">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0B2B22">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="이전수당 RELOCATE BENEFIT">
+<meta property="og:title" content="이전수당 — 지방으로 옮기면 2년에 최대 2,510만">
+<meta property="og:description" content="이전 권역·이사 형태·이사비 3개만 고르면 이주·조기·원거리 수당 24개월 누적과 이사비 상한, 취득세 감면까지. 제2차 공공기관 지방이전 정착지원 계산기.">
+<meta property="og:url" content="__SITE_URL__">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="__SITE_URL__assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="이전수당 — 제2차 공공기관 지방이전 정착지원 계산기">
+<meta name="twitter:description" content="월 최대 90만·2년 2,160만·이사비 포함 2,510만. 이주·조기·원거리 수당과 지방 취득세 감면을 3클릭으로.">
+<meta name="twitter:image" content="__SITE_URL__assets/og.png">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style id="app-css">__APP_CSS__</style>
+<style id="pf-mate">__PF_MATE_CSS__</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"이전수당 — 제2차 공공기관 지방이전 정착지원 계산기","url":"__SITE_URL__","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"description":"제2차 공공기관 지방이전(2026-12-23 발표) 정착지원 계산기. 이전 권역·이사 형태·이사비 실비를 고르면 이주수당 월 20만원·조기이전수당 월 25~50만원·원거리 이전수당 월 10~20만원의 24개월 누적과 이사비 350만원 상한, 1차 이전 630만원 대비 배수, 지방 주택 취득세 감면(85제곱미터 이하 면제·102제곱미터 이하 75%·135제곱미터 이하 62.5%)을 계산하는 무료 도구."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"제2차 공공기관 지방이전 수당은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"2026-12-23 국토교통부 발표 기준으로 이주수당 월 20만원(2년), 조기 이전수당 가족 동반 월 50만원·단독 월 25만원(2년), 원거리 이전수당 전라·경상·제주 등 월 20만원·강원·충북·대전·세종 등 월 10만원(2년)입니다. 이사비는 실비 최대 350만원입니다. 모두 받으면 월 최대 90만원, 24개월 2,160만원, 이사비 포함 최대 2,510만원으로 1차 이전 최대 630만원의 약 3.98배입니다."}},{"@type":"Question","name":"조기 이전수당의 '조기'는 언제까지 이전해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"2026-12-23 발표에서는 '조기'의 기준 시점이 정해지지 않았습니다. 국토교통부 1차관은 2026-12-24 라디오 인터뷰에서 기관별 이전계획을 2027년 상반기까지 지방시대위원회 심의를 거쳐 확정한다고 밝혔습니다. 따라서 조기 이전의 기준일은 소속 기관의 이전계획·인사 공지로 확인해야 합니다."}},{"@type":"Question","name":"충남·경북·울산·부산·대구·경남은 원거리 이전수당을 받나요?","acceptedAnswer":{"@type":"Answer","text":"발표문은 원거리 이전수당을 '전라·경상·제주 등 월 20만원', '강원·충북·대전·세종 등 월 10만원'으로만 명시해 충남·경북·울산·부산·대구·경남의 해당 여부는 확인되지 않았습니다. 이 도구는 이 지역들을 '기관 안내 확인'으로 두고 보수적으로 0원으로 계산하며, 해당된다면 월 20만원(24개월 480만원) 또는 월 10만원(24개월 240만원)이 더해질 수 있다고 안내합니다."}},{"@type":"Question","name":"지방 주택을 사면 취득세가 얼마나 감면되나요?","acceptedAnswer":{"@type":"Answer","text":"전용면적 85제곱미터 이하는 면제, 85제곱미터 초과 102제곱미터 이하는 75%, 102제곱미터 초과 135제곱미터 이하는 62.5% 감면입니다. 이 구간은 현행 지방세특례제한법 제81조 제3항과 같고, 1가구 1주택이 되도록 취득하고 전입 후 3년 이상 상시거주 등 요건이 있습니다. 다만 면제 대상이라도 산출 취득세가 200만원을 넘으면 최소납부세제(제177조의2)에 따라 85%까지만 감면됩니다. 지방교육세·농어촌특별세 등 부가세목과 다주택 여부는 지자체 확인이 필요합니다."}},{"@type":"Question","name":"이사비는 얼마까지 받나요?","acceptedAnswer":{"@type":"Answer","text":"이사비는 실비 최대 350만원입니다. 1차 이전 당시 최대 150만원에서 200만원 늘었습니다. 실제 이사비가 350만원을 넘으면 초과분은 본인이 부담합니다."}},{"@type":"Question","name":"아파트 특별공급도 받나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 이전 기관 종사자 대상 주택 특별공급은 이번 대책에서 제외됐습니다. 홍지선 국토교통부 장관은 2026-12-23 브리핑에서 특별공급은 현재 검토하지 않는다고 밝혔습니다. 대신 이주 종사자 전용 특화형 임대주택 공급, 공공임대 공실 입주 요건 완화, 버팀목 전세대출 소득요건 완화 등이 추진됩니다."}},{"@type":"Question","name":"수당은 언제부터 지급되나요?","acceptedAnswer":{"@type":"Answer","text":"정부는 2027년 하반기부터 이전에 착수할 계획입니다. 임차 청사를 쓰는 기관은 2027년 하반기부터 바로 이전할 수 있도록 준비 중이고(국토부 1차관, 2026-12-24), 법령 개정이나 청사 신축이 필요한 기관은 이전 시기가 달라질 수 있습니다. 지급 시점·신청 창구는 소속 기관 인사·총무 공지로 확인해야 합니다."}},{"@type":"Question","name":"1차 공공기관 지방이전과 뭐가 달라졌나요?","acceptedAnswer":{"@type":"Answer","text":"이사비 한도가 150만원에서 350만원으로 늘고, 조기 이전수당(가족 월 50만원·단독 월 25만원, 2년)과 원거리 이전수당(월 20만원 또는 10만원, 2년)이 신설됐습니다. 이주수당 월 20만원(2년)은 그대로입니다. 이사비 포함 최대 지원액은 1차 630만원에서 2차 2,510만원으로 약 4배가 됐고, 지원 과제도 38개에서 55개로 늘었습니다."}},{"@type":"Question","name":"배우자도 지원되나요?","acceptedAnswer":{"@type":"Answer","text":"지방이전으로 불가피하게 퇴직한 배우자는 실업급여 지급 대상에 포함하는 방안이 추진됩니다. 공무원·교원 배우자는 직급·직렬 요건 완화와 전입 지원을 받습니다. 자녀는 정원 외 전·입학, 자율형 공립고 2.0 협약 기관 임직원 자녀 30% 이내 우선 선발 등이 지원될 예정입니다."}},{"@type":"Question","name":"이 도구의 결과가 실제 지급액과 같은가요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 이 도구는 국토교통부·소속 기관의 공식 서비스가 아닌 참고용 계산기입니다. 2026-12-23 발표와 2026-12-25까지 확인한 보도, 법령을 토대로 한 예상치이며, 최종 지급 기준·금액·신청 창구는 소속 기관 인사·총무 공지와 지자체 안내를 확인해야 합니다."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"딸깍공방","item":"https://pickteller.com/"},{"@type":"ListItem","position":2,"name":"이전수당","item":"__SITE_URL__"}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#scan">수당 계산기로 바로 가기</a>
+
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#top" aria-label="이전수당 홈">
+      <span class="mark" aria-hidden="true"><!--PF_BRAND_MARK--></span>
+      <span class="brand-txt"><b>이전수당</b><i>RELOCATE BENEFIT</i></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#scan">수당 계산</a>
+      <a href="#structure">수당 구조</a>
+      <a href="#tax-guide">취득세 감면</a>
+      <a href="#prepare">준비물</a>
+      <a href="#sources">출처</a>
+    </nav>
+    <a class="btn primary sm" href="#scan">내 수당 계산</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ── 히어로 ─────────────────────────────── -->
+  <section class="hero">
+    <div class="hero-in">
+      <div class="hero-copy">
+        <p class="eyebrow">2차 공공기관 지방이전 · <span style="white-space:nowrap">2026-12-23 국토부 발표</span></p>
+        <h1>지방으로 옮기면,<br><em>2년에 2,510만</em></h1>
+        <p class="lede">2026-12-23 정부가 <b>174개 기관·약 3만 5,000명</b>의 지방이전을 발표했어요. <b>이전 권역 · 이사 형태 · 이사비</b> 세 개만 고르면 <b>이주수당 20만 + 조기이전수당 25~50만 + 원거리수당 10~20만</b>을 24개월로 합산하고, 이사비 350만 상한과 <b>지방 취득세 감면</b>까지 바로 계산해 드려요.</p>
+        <div class="statusline">
+          <span class="st green">최대 월 90만 · 24개월 2,160만</span>
+          <span class="st info">이사비 포함 최대 2,510만</span>
+          <span class="st info">2027년 하반기 이전 착수</span>
+          <span class="st warn">공식 서비스 아님 · 참고용</span>
+        </div>
+        <ul class="chips">
+          <li>174개 기관 · 3.5만 종사자</li>
+          <li>이주수당 월 20만 × 2년</li>
+          <li>조기 가족 50만 / 단독 25만</li>
+          <li>원거리 20만 / 10만</li>
+          <li>이사비 최대 350만</li>
+          <li>입력값 서버 전송 0</li>
+        </ul>
+        <p class="hero-note">2026-12-25 확인 — 금액은 <b>2026-12-23 국토교통부 보도자료·관계부처 합동브리핑</b> 기준이에요. 조기 이전의 기준 시점과 원거리수당 세부 권역(충남·경북·울산·부산·대구·경남)은 아직 공표되지 않아 <b>기관 안내 확인</b>으로 표시했어요. 아파트 특별공급은 이번 대책에서 빠졌어요.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#scan">내 수당 계산하기</a>
+          <a class="btn ghost" href="#structure">1차 vs 2차 먼저 보기</a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 440 392" role="presentation">
+          <defs>
+            <linearGradient id="rbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14463A"/><stop offset=".6" stop-color="#0B2B22"/><stop offset="1" stop-color="#051712"/></linearGradient>
+            <radialGradient id="rbloom" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F2C879" stop-opacity=".3"/><stop offset="1" stop-color="#F2C879" stop-opacity="0"/></radialGradient>
+            <radialGradient id="rgreen" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8FD8B9" stop-opacity=".26"/><stop offset="1" stop-color="#8FD8B9" stop-opacity="0"/></radialGradient>
+            <linearGradient id="rbar1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3FAE86"/><stop offset="1" stop-color="#1F7A5C"/></linearGradient>
+            <linearGradient id="rbar2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F2CE86"/><stop offset="1" stop-color="#D2952B"/></linearGradient>
+            <linearGradient id="rbar3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7ED0B3"/><stop offset="1" stop-color="#2B9370"/></linearGradient>
+          </defs>
+          <rect x="1" y="1" width="438" height="390" rx="26" fill="url(#rbg)"/>
+          <rect x="1.5" y="1.5" width="437" height="389" rx="25.5" fill="none" stroke="#F2C879" stroke-opacity=".28"/>
+          <ellipse cx="344" cy="40" rx="200" ry="100" fill="url(#rbloom)"/>
+          <ellipse cx="58" cy="360" rx="170" ry="90" fill="url(#rgreen)"/>
+          <rect class="hero-sweep" x="48" y="1" width="344" height="1.8" rx=".9" fill="#F2C879" opacity=".8"/>
+
+          <text x="26" y="34" fill="#F2C879" font-size="10.5" font-weight="700" letter-spacing=".14em">RELOCATE BENEFIT · 2차 지방이전</text>
+          <text x="26" y="62" fill="#FFFFFF" font-size="21" font-weight="780" letter-spacing="-.025em">지방으로 옮기면, 2년에 얼마</text>
+          <text x="26" y="82" fill="#9CC7B3" font-size="10.6" font-weight="560">예시 · 가족과 조기 이전 · 전라·경상·제주 · 이사비 350만</text>
+
+          <!-- 월 수당 카드 -->
+          <rect x="26" y="96" width="388" height="152" rx="18" fill="#0E3A2E" fill-opacity=".74" stroke="rgba(242,200,121,.32)"/>
+          <text x="44" y="121" fill="#BFD8CC" font-size="10.8" font-weight="700" letter-spacing=".04em">월 수당 합계 · 24개월 지급</text>
+          <text x="396" y="121" text-anchor="end" fill="#FFFFFF" font-size="15" font-weight="820">월 90만원</text>
+
+          <!-- row 1 -->
+          <text x="44" y="152" fill="#DCEAE2" font-size="11.4" font-weight="640">이주수당</text>
+          <rect x="112" y="141" width="212" height="14" rx="7" fill="#FFFFFF" fill-opacity=".08"/>
+          <rect x="112" y="141" width="85" height="14" rx="7" fill="url(#rbar1)"/>
+          <text x="396" y="153" text-anchor="end" fill="#EAF5EF" font-size="11.6" font-weight="720">월 20만</text>
+          <!-- row 2 -->
+          <text x="44" y="184" fill="#DCEAE2" font-size="11.4" font-weight="640">조기이전수당</text>
+          <rect x="112" y="173" width="212" height="14" rx="7" fill="#FFFFFF" fill-opacity=".08"/>
+          <rect x="112" y="173" width="212" height="14" rx="7" fill="url(#rbar2)"/>
+          <text x="396" y="185" text-anchor="end" fill="#FBE6BB" font-size="11.6" font-weight="720">월 50만</text>
+          <!-- row 3 -->
+          <text x="44" y="216" fill="#DCEAE2" font-size="11.4" font-weight="640">원거리수당</text>
+          <rect x="112" y="205" width="212" height="14" rx="7" fill="#FFFFFF" fill-opacity=".08"/>
+          <rect x="112" y="205" width="85" height="14" rx="7" fill="url(#rbar3)"/>
+          <text x="396" y="217" text-anchor="end" fill="#EAF5EF" font-size="11.6" font-weight="720">월 20만</text>
+          <text x="44" y="238" fill="#8FB5A3" font-size="9.6" font-weight="560">단독 이전이면 조기 25만 · 강원·충북·대전·세종은 원거리 10만</text>
+
+          <!-- 총액 카드 -->
+          <rect x="26" y="258" width="388" height="96" rx="18" fill="#123F32" stroke="rgba(143,216,185,.35)"/>
+          <text x="44" y="283" fill="#BFD8CC" font-size="10.8" font-weight="700" letter-spacing=".04em">이사비 포함 최대 지원액</text>
+          <text x="44" y="317" fill="#FFFFFF" font-size="27" font-weight="820" letter-spacing="-.02em">2,510만원</text>
+          <text x="44" y="337" fill="#9CC7B3" font-size="10.2" font-weight="560">수당 2,160만 + 이사비 350만</text>
+          <g class="hero-pin">
+            <rect x="286" y="292" width="112" height="44" rx="14" fill="#F2C879" fill-opacity=".16" stroke="#F2C879" stroke-opacity=".55"/>
+            <text x="342" y="309" text-anchor="middle" fill="#F2C879" font-size="9.6" font-weight="700">1차 630만 대비</text>
+            <text x="342" y="327" text-anchor="middle" fill="#FFF4D8" font-size="15" font-weight="820">약 3.98배</text>
+          </g>
+          <text x="220" y="376" text-anchor="middle" fill="#7FA694" font-size="9.2" font-weight="560">2026-12-23 국토교통부 발표 · 확인일 2026-12-25 · 참고용</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 계산기 ─────────────────────────────── -->
+  <section class="sec" id="scan">
+    <div class="print-only print-head">
+      <b>이전수당 — 제2차 공공기관 지방이전 정착지원 계산 요약</b>
+      <span>인쇄일 <span id="print-date"></span> · 2026-12-23 국토교통부 「제2차 공공기관 지방이전 계획」 보도자료 기준 · 공식 정부 서비스 아님 · 참고용 · 확인일 2026-12-25</span>
+    </div>
+    <div class="sec-head">
+      <p class="kicker">딸깍 3입력</p>
+      <h2>권역·이사 형태·이사비만 고르면 <em>2년 수당</em>이 나옵니다</h2>
+      <p class="sub">금액은 2026-12-23 발표 기준이에요. <b>이주수당 월 20만원(2년)</b>은 누구나, <b>조기이전수당</b>은 조기 이전 시 가족 월 50만·단독 25만, <b>원거리수당</b>은 권역에 따라 월 20만 또는 10만이에요.</p>
+    </div>
+
+    <div class="work">
+      <form class="panel form-panel" id="form" novalidate onsubmit="return false">
+        <!-- ① 권역 -->
+        <div class="step">
+          <div class="step-head"><span class="step-n">1</span><h3>어디로 이전하나요?</h3><span>원거리 이전수당</span></div>
+          <div class="opt-grid three" role="radiogroup" aria-label="이전 권역">
+            <label class="opt"><input type="radio" name="region" value="far" id="rg-far" checked>
+              <span class="dot" aria-hidden="true"></span>
+              <span class="ol">전라·경상·제주</span>
+              <span class="os">원거리 <b>월 20만</b><br>24개월 480만</span></label>
+            <label class="opt"><input type="radio" name="region" value="mid" id="rg-mid">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="ol">강원·충북·대전·세종</span>
+              <span class="os">원거리 <b>월 10만</b><br>24개월 240만</span></label>
+            <label class="opt"><input type="radio" name="region" value="other" id="rg-other">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="ol">그 밖</span>
+              <span class="os">충남·경북·울산·부산·대구·경남<br><em>기관 안내 확인</em> · 보수적 0원</span></label>
+          </div>
+          <p class="hint" id="region-hint">발표문은 원거리수당을 ‘전라·경상·제주 등’과 ‘강원·충북·대전·세종 등’으로만 적었어요. ‘그 밖’은 해당 여부가 확인되지 않아 0원으로 두고, 해당될 경우의 범위를 함께 알려 드려요.</p>
+        </div>
+
+        <!-- ② 이사 형태 -->
+        <div class="step">
+          <div class="step-head"><span class="step-n">2</span><h3>어떤 이사 형태인가요?</h3><span>조기이전수당</span></div>
+          <div class="opt-grid three" role="radiogroup" aria-label="이사 형태">
+            <label class="opt"><input type="radio" name="move" value="family" id="mv-family" checked>
+              <span class="dot" aria-hidden="true"></span>
+              <span class="ol">조기 · 가족과 함께</span>
+              <span class="os">조기이전 <b>월 50만</b><br>24개월 1,200만</span></label>
+            <label class="opt"><input type="radio" name="move" value="single" id="mv-single">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="ol">조기 · 단독 이전</span>
+              <span class="os">조기이전 <b>월 25만</b><br>24개월 600만</span></label>
+            <label class="opt"><input type="radio" name="move" value="none" id="mv-none">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="ol">조기 이전 아님</span>
+              <span class="os">조기이전 <b>0원</b><br>이주·원거리 수당만</span></label>
+          </div>
+          <p class="hint"><b>조기 기준 시점은 기관별 이전계획(2027년 상반기 확정 예정)에 따라 정해져요.</b> ‘조기’에 해당하는지는 소속 기관 공지로 확인하세요.</p>
+        </div>
+
+        <!-- ③ 이사비 -->
+        <div class="step">
+          <div class="step-head"><span class="step-n">3</span><h3>예상 이사비 실비는?</h3><span>최대 350만 상한</span></div>
+          <label class="field">
+            <span class="lbl">이사비 실비 (만원)</span>
+            <span class="input-row"><input id="move-cost" type="number" min="0" step="10" inputmode="numeric" value="350" aria-label="이사비 실비(만원)"><span class="unit">만원</span></span>
+          </label>
+          <div class="qchips" role="group" aria-label="이사비 빠른 선택">
+            <button type="button" class="qchip" data-cost="100" aria-pressed="false">100만</button>
+            <button type="button" class="qchip" data-cost="200" aria-pressed="false">200만</button>
+            <button type="button" class="qchip" data-cost="300" aria-pressed="false">300만</button>
+            <button type="button" class="qchip" data-cost="350" aria-pressed="true">350만 (상한)</button>
+          </div>
+          <p class="hint" id="move-hint">이사비는 실비 기준 <b>최대 350만원</b>이에요(1차 이전 150만원에서 200만원 증가).</p>
+        </div>
+
+        <div class="actions">
+          <button class="btn ghost sm" type="button" id="reset">기본 예시값으로</button>
+          <button class="btn ghost sm" type="button" id="share-btn">결과 요약 복사</button>
+          <button class="btn ghost sm" type="button" id="print-btn">A4로 인쇄</button>
+        </div>
+      </form>
+
+      <aside class="result" id="result" aria-live="polite" aria-label="수당 계산 결과">
+        <div class="verdict" id="verdict" data-tone="green">
+          <p class="vk" id="v-kicker">2년 정착지원 합계 <i>2026-12-23 국토부 발표 기준</i></p>
+          <p class="vmain" id="v-main">—</p>
+          <p class="vsub" id="v-sub"></p>
+          <div class="vchips" id="v-chips"></div>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi hi"><span class="k">월 수당 합계</span><b class="v" id="k-monthly">—</b><span class="s" id="k-monthly-s"></span></div>
+          <div class="kpi hi"><span class="k">24개월 누적 수당</span><b class="v" id="k-allow">—</b><span class="s" id="k-allow-s"></span></div>
+          <div class="kpi am"><span class="k">이사비 포함 총액</span><b class="v" id="k-total">—</b><span class="s" id="k-total-s"></span></div>
+          <div class="kpi" id="k-ratio-box"><span class="k">1차 이전(630만) 대비</span><b class="v" id="k-ratio">—</b><span class="s" id="k-ratio-s"></span></div>
+        </div>
+
+        <div class="rsec">
+          <h3>항목별 분해 <i>24개월 기준</i></h3>
+          <p class="rsub">막대는 24개월 금액을 같은 눈금으로 비교한 거예요.</p>
+          <div class="bar-list" id="bars"></div>
+        </div>
+
+        <div class="rsec">
+          <h3>꼭 확인하세요</h3>
+          <ul class="fixed-notes" id="fixed-notes"></ul>
+        </div>
+
+        <!-- 접기 1: 취득세 감면 -->
+        <details class="detail-box" id="tax-box">
+          <summary><span class="dh"><span>지방 주택 취득세 감면 계산기</span><span class="ds">85㎡ 이하 면제 · 102㎡ 75% · 135㎡ 62.5% · 1가구 1주택 간이 추정</span></span></summary>
+          <div class="db-body">
+            <div class="tax-grid">
+              <div>
+                <label class="field"><span class="lbl">주택 가격 (만원)</span>
+                  <span class="input-row"><input id="house-price" type="number" min="0" step="500" inputmode="numeric" value="50000" aria-label="주택 가격(만원)"><span class="unit">만원</span></span></label>
+                <div class="qchips" role="group" aria-label="주택 가격 빠른 선택">
+                  <button type="button" class="qchip" data-price="30000" aria-pressed="false">3억</button>
+                  <button type="button" class="qchip" data-price="50000" aria-pressed="true">5억</button>
+                  <button type="button" class="qchip" data-price="70000" aria-pressed="false">7억</button>
+                  <button type="button" class="qchip" data-price="100000" aria-pressed="false">10억</button>
+                </div>
+                <label class="field" style="margin-top:10px"><span class="lbl">전용면적 (㎡)</span>
+                  <span class="input-row"><input id="house-area" type="number" min="0" step="1" inputmode="decimal" value="84" aria-label="전용면적(제곱미터)"><span class="unit">㎡</span></span></label>
+                <div class="qchips" role="group" aria-label="전용면적 빠른 선택">
+                  <button type="button" class="qchip" data-area="59" aria-pressed="false">59</button>
+                  <button type="button" class="qchip" data-area="84" aria-pressed="true">84</button>
+                  <button type="button" class="qchip" data-area="99" aria-pressed="false">99</button>
+                  <button type="button" class="qchip" data-area="114" aria-pressed="false">114</button>
+                  <button type="button" class="qchip" data-area="135" aria-pressed="false">135</button>
+                </div>
+              </div>
+              <div class="tax-out">
+                <div class="tax-box"><span class="tk">예상 일반 취득세 (1주택 · 간이)</span><b class="tv" id="tax-base">—</b><span class="ts" id="tax-base-s"></span></div>
+                <div class="tax-box gr"><span class="tk">면적 감면율 → 적용 감면율</span><b class="tv" id="tax-rate">—</b><span class="ts" id="tax-rate-s"></span></div>
+                <div class="tax-box am"><span class="tk">예상 취득세 감면액</span><b class="tv" id="tax-relief">—</b><span class="ts" id="tax-relief-s"></span></div>
+                <div class="tax-box"><span class="tk">감면 후 예상 취득세</span><b class="tv" id="tax-pay">—</b><span class="ts" id="tax-pay-s"></span></div>
+              </div>
+            </div>
+            <ul class="tax-notes">
+              <li>취득세율은 1주택 유상취득 기준 <b>6억원 이하 1% · 6억 초과 9억 이하 (가액×2/3−3)% · 9억 초과 3%</b>(지방세법 제11조)를 6억~9억 구간 소수 넷째 자리까지 반영한 <b>간이 추정</b>이에요.</li>
+              <li><b>최소납부세제</b> — 면제 구간(85㎡ 이하)이라도 산출 취득세가 <b>200만원을 넘으면 85%까지만</b> 감면돼요(지방세특례제한법 제177조의2 제1항). 200만원 이하이면 전액 면제예요.</li>
+              <li>이 면적 구간은 <b>현행 지방세특례제한법 제81조 제3항</b>과 같고 적용기한은 <b>2028-12-31까지 취득분</b>이에요. 2차 이전기관은 이전공공기관 고시·후속 법령 정비에 따라 적용 시점이 달라질 수 있어요.</li>
+              <li><b>지방교육세(취득세율의 10%)·농어촌특별세</b>는 이 감면(취득세만)과 별도 세목이에요. 다주택·조정대상지역 중과, 1가구 1주택 요건(취득일부터 3개월 내 전입, 3년 이상 상시거주, 이전일 전 매각 시 추징)은 <b>위택스·관할 지자체</b>에서 확인하세요.</li>
+            </ul>
+          </div>
+        </details>
+
+        <!-- 접기 2: 월별 현금흐름 -->
+        <details class="detail-box" id="cash-box">
+          <summary><span class="dh"><span>월별 현금흐름 표 (1~24개월)</span><span class="ds">이주·조기·원거리 수당의 월별·누적 금액</span></span></summary>
+          <div class="db-body">
+            <div class="tbl-wrap">
+              <table class="cf" id="cf-table">
+                <caption id="cf-cap">—</caption>
+                <thead><tr><th scope="col">월</th><th scope="col">이주</th><th scope="col">조기</th><th scope="col">원거리</th><th scope="col">누적</th></tr></thead>
+                <tbody id="cf-body"></tbody>
+                <tfoot><tr><td>합계</td><td id="cf-sum-mig">—</td><td id="cf-sum-early">—</td><td id="cf-sum-rem">—</td><td id="cf-sum-all">—</td></tr></tfoot>
+              </table>
+            </div>
+            <p class="note" id="cf-note">—</p>
+          </div>
+        </details>
+
+        <div class="actions no-print">
+          <button class="btn ghost sm" type="button" id="print-btn2">A4로 인쇄·PDF 저장</button>
+          <button class="btn ghost sm" type="button" id="share-btn2">결과 요약 복사</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ── 수당 구조 ──────────────────────────── -->
+  <section class="sec" id="structure">
+    <div class="sec-head">
+      <p class="kicker">2026-12-23 발표 구조</p>
+      <h2>수당은 <em>네 가지</em>, 전부 24개월 또는 1회예요</h2>
+      <p class="sub">정부는 1차 이전(최대 630만원)보다 지원 과제를 38개에서 55개로 늘렸어요. 종사자 1인당 현금성 지원은 최대 <b>2,510만원</b>까지 늘어납니다.</p>
+    </div>
+    <div class="tier-grid">
+      <article class="tier-card">
+        <span class="tier-k">기본</span>
+        <h3 class="tier-h">이주수당</h3>
+        <p class="tier-v">월 20만 <small>× 24개월</small></p>
+        <p class="tier-p">지방으로 이주하는 종사자에게 <b>월 20만원씩 2년</b>. 1차 이전과 같은 금액이에요. 24개월 <b>480만원</b>.</p>
+      </article>
+      <article class="tier-card is-key">
+        <span class="tier-k">신설 · 조기</span>
+        <h3 class="tier-h">조기이전수당</h3>
+        <p class="tier-v">월 25~50만 <small>× 24개월</small></p>
+        <p class="tier-p">조기에 이전하면 <b>가족 동반 월 50만원</b>, <b>단독 월 25만원</b>을 2년간. 24개월 <b>1,200만 / 600만원</b>. ‘조기’ 기준 시점은 기관별 이전계획에 따라 정해져요.</p>
+      </article>
+      <article class="tier-card is-key">
+        <span class="tier-k">신설 · 원거리</span>
+        <h3 class="tier-h">원거리 이전수당</h3>
+        <p class="tier-v">월 10~20만 <small>× 24개월</small></p>
+        <p class="tier-p"><b>전라·경상·제주 등 월 20만원</b>, <b>강원·충북·대전·세종 등 월 10만원</b>을 2년간. 24개월 <b>480만 / 240만원</b>. 충남·경북·울산·부산·대구·경남은 기관 안내 확인.</p>
+      </article>
+      <article class="tier-card">
+        <span class="tier-k">1회 · 실비</span>
+        <h3 class="tier-h">이사비</h3>
+        <p class="tier-v">최대 350만</p>
+        <p class="tier-p">실비 기준 <b>최대 350만원</b>. 1차 이전 한도 150만원에서 200만원 늘었어요. 초과분은 본인 부담.</p>
+      </article>
+    </div>
+    <p class="tier-note">최대 조합: 가족과 함께 조기 이전 + 전라·경상·제주(원거리 월 20만) → 월 90만원 · 24개월 2,160만원 + 이사비 350만원 = <b>2,510만원</b>(1차 630만원의 약 3.98배).</p>
+
+    <div class="sec-head" style="margin-top:34px">
+      <h2 style="font-size:clamp(20px,2.4vw,26px)">1차 이전과 <em>바뀐 것</em></h2>
+    </div>
+    <div class="cmp-wrap">
+      <table class="cmp-table">
+        <thead><tr><th>항목</th><th>1차 이전</th><th>2차 이전 (2026-12-23)</th></tr></thead>
+        <tbody>
+          <tr><th>이사비</th><td class="old">최대 150만원</td><td class="new"><b>최대 350만원</b><span class="tag">+200만</span></td></tr>
+          <tr><th>이주수당</th><td class="old">월 20만원 · 2년</td><td class="new"><b>월 20만원 · 2년</b> (유지) · 480만원</td></tr>
+          <tr><th>조기이전수당</th><td class="old">없음</td><td class="new">신설 · 가족 <b>월 50만</b> / 단독 <b>월 25만</b> · 2년<span class="tag am">신설</span></td></tr>
+          <tr><th>원거리 이전수당</th><td class="old">없음</td><td class="new">신설 · 전라·경상·제주 등 <b>월 20만</b> / 강원·충북·대전·세종 등 <b>월 10만</b> · 2년<span class="tag am">신설</span></td></tr>
+          <tr><th>지원 과제</th><td class="old">38개</td><td class="new"><b>55개</b></td></tr>
+          <tr><th>최대 현금 지원</th><td class="old">630만원</td><td class="new"><b>2,510만원</b> (약 3.98배)<span class="tag">+1,880만</span></td></tr>
+          <tr><th>지방 주택 취득세</th><td class="old">면적별 감면(현행 법)</td><td class="new">85㎡ 이하 면제 · 102㎡ 75% · 135㎡ 62.5% <b>유지·강조</b></td></tr>
+          <tr><th>아파트 특별공급</th><td class="old">—</td><td class="new">이번 대책에서 <b>제외</b>(검토 안 함)<span class="tag warn">제외</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cmp-foot">근거: 국토교통부 「제2차 공공기관 지방이전 계획」 보도자료(2026-12-23) · 관계부처 합동브리핑 · 국토교통부 1차관 라디오 인터뷰(2026-12-24). 1차 630만원은 보도자료가 비교한 값이에요.</p>
+  </section>
+
+  <!-- ── 취득세 감면 안내 ───────────────────── -->
+  <section class="sec" id="tax-guide">
+    <div class="sec-head">
+      <p class="kicker">주거 지원 · 취득세</p>
+      <h2>지방 주택을 사면 <em>면적별로</em> 취득세가 줄어듭니다</h2>
+      <p class="sub">2026-12-23 발표의 감면 구간은 <b>현행 지방세특례제한법 제81조 제3항</b>과 같아요. 계산은 위 결과 카드의 <b>‘지방 주택 취득세 감면 계산기’</b>를 펼쳐서 써 보세요.</p>
+    </div>
+    <div class="cmp-wrap">
+      <table class="cmp-table">
+        <thead><tr><th>전용면적</th><th>감면율</th><th>예시 (취득세 600만원일 때)</th></tr></thead>
+        <tbody>
+          <tr><th>85㎡ 이하</th><td class="new"><b>면제</b> (100%)</td><td class="old">면적 감면율 100% — 단, 산출 취득세 200만원 초과 시 최소납부세제로 <b>85%</b>(510만원)만 감면</td></tr>
+          <tr><th>85㎡ 초과 ~ 102㎡ 이하</th><td class="new"><b>75% 감면</b></td><td class="old">450만원 감면</td></tr>
+          <tr><th>102㎡ 초과 ~ 135㎡ 이하</th><td class="new"><b>62.5% 감면</b></td><td class="old">375만원 감면</td></tr>
+          <tr><th>135㎡ 초과</th><td class="new">해당 없음</td><td class="old">감면 없음</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="fixed-notes" style="margin-top:14px;max-width:900px">
+      <li><b>요건</b> — 이전공공기관을 따라 이주하는 임직원(중앙행정기관 이전 공무원 포함)이 해당 지역에 거주할 목적으로 주택을 취득해 <b>1가구 1주택</b>이 되는 경우. 취득일(이전일이 늦으면 이전일)부터 <b>3개월 내 전입</b>, <b>3년 이상 상시거주</b>해야 하고 이전일 전 매각·증여, 3년 미만 보유 후 매각·임대 시 감면세액을 추징해요.</li>
+      <li><b>적용기한</b> — 현행 법상 <b>2028-12-31까지 취득분</b>. 2차 이전기관은 이전공공기관 고시·법령 정비에 따라 적용 시점이 달라질 수 있어요.</li>
+      <li><b>부가세목</b> — 지방교육세(취득세율의 10%)·농어촌특별세 등은 이 감면과 별도예요. 다주택·조정대상지역 중과세율은 적용 여부가 달라요.</li>
+      <li><b>미공표·개인별 판단</b> — 감면 한도·부가세목·다주택 여부는 <b>위택스·관할 지자체</b>에서 확인하세요. 이 도구는 1주택 유상취득 간이 추정치예요.</li>
+    </ul>
+  </section>
+
+  <!-- ── 준비물 체크리스트 ──────────────────── -->
+  <section class="sec" id="prepare">
+    <div class="sec-head">
+      <p class="kicker">이전 전에 챙길 것</p>
+      <h2>숫자를 믿기 전에 <em>기관 공지</em>부터 확인하세요</h2>
+      <p class="sub">기관별 이전계획은 <b>2027년 상반기</b> 지방시대위원회 심의를 거쳐 확정될 예정이에요. 지금은 큰 틀만 발표된 단계예요.</p>
+    </div>
+    <div class="prep-grid">
+      <div class="pcard">
+        <h3>준비 체크리스트</h3>
+        <p class="psub">눌러서 체크해 두면 이 브라우저에 저장돼요.</p>
+        <div class="checklist" id="checklist">
+          <label class="cl-item"><input type="checkbox" id="cl1"><span><b>내 기관의 이전 지역·시기 확인</b> — 174개 기관 배치(2026-12-23 발표), 기관별 이전계획은 2027년 상반기 확정 예정</span></label>
+          <label class="cl-item"><input type="checkbox" id="cl2"><span><b>‘조기 이전’ 기준 시점 확인</b> — 기관별 이전계획·인사 공지에 따라 달라요</span></label>
+          <label class="cl-item"><input type="checkbox" id="cl3"><span><b>원거리수당 권역 해당 여부 확인</b> — 충남·경북·울산·부산·대구·경남은 발표문에 명시되지 않았어요</span></label>
+          <label class="cl-item"><input type="checkbox" id="cl4"><span><b>지급 시점·신청 창구 확인</b> — 인사·총무 공지가 기준(임차 청사 기관은 2027년 하반기 즉시 이전 준비)</span></label>
+          <label class="cl-item"><input type="checkbox" id="cl5"><span><b>이사비 영수증·실비 상한 350만원</b> — 초과분은 본인 부담</span></label>
+          <label class="cl-item"><input type="checkbox" id="cl6"><span><b>취득세 감면 요건</b> — 1가구 1주택 · 3개월 내 전입 · 3년 상시거주 · 이전일 전 매각 시 추징</span></label>
+          <label class="cl-item"><input type="checkbox" id="cl7"><span><b>배우자 지원</b> — 불가피한 퇴직 배우자 실업급여 대상 포함 · 공무원·교원 배우자 전입 지원</span></label>
+          <label class="cl-item"><input type="checkbox" id="cl8"><span><b>아파트 특별공급은 이번 대책 제외</b> — 특화형 임대·공공임대 공실·버팀목 소득요건 완화로 대체</span></label>
+        </div>
+        <div class="cl-top">
+          <div class="cl-bar" aria-hidden="true"><i id="cl-bar-i"></i></div>
+          <span class="cl-count" id="cl-count">0 / 8 완료</span>
+          <button type="button" class="cl-reset" id="cl-reset">체크 비우기</button>
+        </div>
+      </div>
+      <div class="pcard">
+        <h3>소속 기관에 물어볼 4가지</h3>
+        <p class="psub">발표문에 없어서 기관 안내가 기준인 항목이에요.</p>
+        <ul class="plist">
+          <li><b>‘조기 이전’ 기준일</b>이 언제인지 — 기관별 이전계획에 따라 정해져요.</li>
+          <li>우리 기관 이전 지역이 <b>원거리수당 월 20만 / 10만 중 어디인지</b>(충남·경북·울산·부산·대구·경남).</li>
+          <li>수당 <b>신청 시점·서류·지급 일정</b> — 인사·총무 공지.</li>
+          <li>이전 <b>시기</b> — 임차 청사는 2027년 하반기 즉시, 법령 개정·청사 신축 기관은 시기가 달라요.</li>
+        </ul>
+        <p class="pnote">이전 기관 종사자 지원책·정주여건 개선계획은 2027년 상반기, 혁신도시 정주여건 개선방안은 2027년 1분기 후속 발표 예정이에요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 연계 제도 ──────────────────────────── -->
+  <section class="sec" id="links">
+    <div class="sec-head">
+      <p class="kicker">함께 보면 좋은 제도</p>
+      <h2>이전 뒤 <em>배우자·집·세금</em>은 여기서 이어서</h2>
+      <p class="sub">이번 대책에 함께 담긴 제도를 딸깍공방 도구로 이어서 확인해 보세요.</p>
+    </div>
+    <div class="link-grid">
+      <a class="link-card" href="https://exit.pickteller.com/" target="_blank" rel="noopener">
+        <span class="lk">퇴사나침반</span><b>배우자 실업급여</b>
+        <span>지방이전으로 불가피하게 퇴직한 배우자도 실업급여 대상에 포함.</span><i>퇴사나침반 →</i>
+      </a>
+      <a class="link-card" href="https://jeonse.pickteller.com/" target="_blank" rel="noopener">
+        <span class="lk">전세문턱</span><b>버팀목 전세대출</b>
+        <span>이전 종사자 버팀목 전세대출 소득요건 완화 추진.</span><i>전세문턱 →</i>
+      </a>
+      <a class="link-card" href="https://rental.pickteller.com/" target="_blank" rel="noopener">
+        <span class="lk">보편문턱</span><b>공공임대·특화형</b>
+        <span>이주 종사자 전용 특화형 임대주택, 혁신도시 공공임대 공실 우선 공급.</span><i>보편문턱 →</i>
+      </a>
+      <a class="link-card" href="https://tax.pickteller.com/" target="_blank" rel="noopener">
+        <span class="lk">환급시계</span><b>세금·연말정산</b>
+        <span>취득세 감면 뒤 연말정산·세금 일정 점검.</span><i>환급시계 →</i>
+      </a>
+      <a class="link-card is-hub" href="https://pickteller.com/" target="_blank" rel="noopener">
+        <span class="lk">딸깍공방</span><b>전체 무료 도구</b>
+        <span>딸깍공방의 모든 계산기와 안내를 한곳에서.</span><i>pickteller.com →</i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── FAQ ───────────────────────────────── -->
+  <section class="sec" id="faq">
+    <div class="sec-head">
+      <p class="kicker">FAQ</p>
+      <h2>헷갈리는 부분만 <em>짧게</em></h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>제2차 공공기관 지방이전 수당은 얼마인가요?</summary>
+        <div class="fa">이주수당 <b>월 20만원(2년)</b>, 조기 이전수당 <b>가족 월 50만원·단독 월 25만원(2년)</b>, 원거리 이전수당 <b>전라·경상·제주 등 월 20만원·강원·충북·대전·세종 등 월 10만원(2년)</b>, 이사비 <b>실비 최대 350만원</b>이에요. 모두 받으면 월 최대 <b>90만원</b>, 24개월 <b>2,160만원</b>, 이사비 포함 <b>2,510만원</b>으로 1차 이전 최대 630만원의 <b>약 3.98배</b>예요.</div>
+      </details>
+      <details>
+        <summary>조기 이전수당의 ‘조기’는 언제까지 이전해야 하나요?</summary>
+        <div class="fa">2026-12-23 발표에서는 ‘조기’의 기준 시점이 정해지지 않았어요. 국토교통부 1차관은 2026-12-24 라디오 인터뷰에서 <b>기관별 이전계획을 2027년 상반기까지 지방시대위원회 심의를 거쳐 확정</b>한다고 밝혔어요. 조기 이전 기준일은 소속 기관의 이전계획·인사 공지로 확인하세요.</div>
+      </details>
+      <details>
+        <summary>충남·경북·울산·부산·대구·경남은 원거리수당을 받나요?</summary>
+        <div class="fa">발표문은 원거리수당을 ‘전라·경상·제주 <b>등</b> 월 20만원’, ‘강원·충북·대전·세종 <b>등</b> 월 10만원’으로만 명시해 충남·경북·울산·부산·대구·경남의 해당 여부는 확인되지 않았어요. 이 도구는 이 지역을 <b>‘기관 안내 확인’</b>으로 두고 보수적으로 0원으로 계산하며, 해당된다면 월 20만원(24개월 480만원) 또는 월 10만원(24개월 240만원)이 더해질 수 있다고 안내해요.</div>
+      </details>
+      <details>
+        <summary>지방 주택을 사면 취득세가 얼마나 감면되나요?</summary>
+        <div class="fa">전용면적 <b>85㎡ 이하 면제</b>, <b>85㎡ 초과 102㎡ 이하 75%</b>, <b>102㎡ 초과 135㎡ 이하 62.5%</b> 감면이에요. 이 구간은 현행 <b>지방세특례제한법 제81조 제3항</b>과 같고, 1가구 1주택이 되도록 취득하고 3개월 내 전입·3년 이상 상시거주 등 요건이 있어요. 다만 면제 대상이라도 산출 취득세가 <b>200만원을 넘으면 최소납부세제</b>(제177조의2)에 따라 <b>85%까지만</b> 감면돼요. 지방교육세·농어촌특별세는 별도이고 다주택 여부도 따로 판단해야 해요.</div>
+      </details>
+      <details>
+        <summary>이사비는 얼마까지 받나요?</summary>
+        <div class="fa">이사비는 <b>실비 최대 350만원</b>이에요. 1차 이전 한도 150만원에서 200만원 늘었어요. 실제 이사비가 350만원을 넘으면 초과분은 본인이 부담해요.</div>
+      </details>
+      <details>
+        <summary>아파트 특별공급도 받나요?</summary>
+        <div class="fa">아니요. 이전 기관 종사자 대상 <b>주택 특별공급은 이번 대책에서 제외</b>됐어요. 홍지선 국토교통부 장관은 2026-12-23 브리핑에서 특별공급은 현재 검토하지 않는다고 밝혔어요. 대신 이주 종사자 전용 <b>특화형 임대주택</b>, 혁신도시·인근 지역 <b>공공임대 공실</b> 입주 요건 완화, <b>버팀목 전세대출 소득요건 완화</b>가 추진돼요.</div>
+      </details>
+      <details>
+        <summary>수당은 언제부터 지급되나요?</summary>
+        <div class="fa">정부는 <b>2027년 하반기</b>부터 이전에 착수해요. 임차 청사를 쓰는 기관은 2027년 하반기부터 바로 이전할 수 있도록 준비 중이고(국토부 1차관, 2026-12-24, 예: 신용회복위원회), 법령 개정이나 청사 신축이 필요한 기관은 시기가 달라질 수 있어요. 지급 시점·신청 창구는 소속 기관 인사·총무 공지로 확인하세요.</div>
+      </details>
+      <details>
+        <summary>1차 공공기관 지방이전과 뭐가 달라졌나요?</summary>
+        <div class="fa">이사비 한도가 150만원에서 <b>350만원</b>으로 늘고, <b>조기 이전수당</b>(가족 월 50만·단독 월 25만, 2년)과 <b>원거리 이전수당</b>(월 20만 또는 10만, 2년)이 신설됐어요. 이주수당 월 20만원(2년)은 그대로예요. 이사비 포함 최대 지원액은 1차 630만원에서 2차 <b>2,510만원</b>으로 약 4배가 됐고, 지원 과제도 38개에서 55개로 늘었어요.</div>
+      </details>
+      <details>
+        <summary>배우자·자녀 지원은 무엇이 있나요?</summary>
+        <div class="fa">지방이전으로 불가피하게 퇴직한 <b>배우자는 실업급여 지급 대상에 포함</b>하는 방안이 추진돼요. 공무원·교원 배우자는 직급·직렬 요건 완화와 전입 지원을 받아요. 자녀는 국공립 어린이집 확충, 정원 외 전·입학, 자율형 공립고 2.0 협약 기관 임직원 자녀 <b>30% 이내 우선 선발</b> 등이 지원될 예정이에요.</div>
+      </details>
+      <details>
+        <summary>이 도구의 결과가 실제 지급액과 같은가요?</summary>
+        <div class="fa">아니요. 이 도구는 국토교통부·소속 기관의 공식 서비스가 아닌 <b>참고용 계산기</b>예요. 2026-12-23 발표와 2026-12-25까지 확인한 보도·법령을 토대로 한 예상치이고, 최종 지급 기준·금액·신청 창구는 소속 기관 인사·총무 공지와 지자체 안내를 확인하세요.</div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ── 출처 ──────────────────────────────── -->
+  <section class="sec" id="sources">
+    <div class="sec-head">
+      <p class="kicker">출처 · 확인일 2026-12-25</p>
+      <h2>숫자와 날짜는 <em>여기서</em> 가져왔어요</h2>
+      <p class="sub">검색 요약이 아니라 <b>국토교통부 보도자료 페이지</b>, <b>대한민국 정책브리핑 브리핑 원문</b>, <b>국가법령정보센터 법령 원문</b>을 대조했어요. 기준이 바뀌면 이 표와 계산기를 함께 고쳐요.</p>
+    </div>
+    <div class="sources-wrap">
+      <table class="sources">
+        <thead><tr><th>항목</th><th>근거</th><th>확인일</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>174개 기관·약 3만 5,000명 지방이전, 2027년 하반기 착수, 이전기관·종사자 지원(이사비 최대 350만·이주수당 월 20만·조기 25~50만·원거리 10~20만), 취득세 감면, 특별공급 미검토</td>
+            <td><a href="https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092788" target="_blank" rel="noopener">국토교통부 보도자료 「제2차 공공기관 지방이전 계획」 발표 (2026-12-23 10:00)</a> · <a href="https://www.korea.kr/briefing/policyBriefingView.do?newsId=156795115" target="_blank" rel="noopener">대한민국 정책브리핑 브리핑 원문</a></td>
+            <td>2026-12-25</td>
+          </tr>
+          <tr>
+            <td>수당 명칭·금액·기간, 1차 630만원 대비 최대 2,510만원, 지원 과제 55개, 인구 분산 7만 5,000명·일자리 5만·연 세수 3,300억, 취득세 구간(85㎡ 이하 면제·102㎡ 75%·135㎡ 62.5%)</td>
+            <td><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148978617" target="_blank" rel="noopener">대한민국 정책브리핑 정책뉴스 「공공기관 174곳 지방이전…내년 하반기부터 혁신도시·세종으로」 (2026-12-23)</a> · <a href="https://www.yna.co.kr/view/AKR20261223071451003" target="_blank" rel="noopener">연합뉴스 종합 (2026-12-23)</a></td>
+            <td>2026-12-25</td>
+          </tr>
+          <tr>
+            <td>아파트 특별공급 제외 — “지금 당장은 특공에 대해서는 검토하지 않는다”(홍지선 장관, 2026-12-23 브리핑)</td>
+            <td><a href="https://www.newsis.com/view/NISX20261223_0003920631" target="_blank" rel="noopener">뉴시스 「지방이전 직원에 월 최대 90만원…아파트 특공은 빠져」 (2026-12-23)</a></td>
+            <td>2026-12-25</td>
+          </tr>
+          <tr>
+            <td>기관별 이전계획 2027년 상반기 확정(지방시대위원회 심의), 임차 청사 기관 2027년 하반기 즉시 이전(예: 신용회복위원회), 법령 개정·청사 신축 기관은 시기 상이</td>
+            <td><a href="https://www.etoday.co.kr/news/view/2664951" target="_blank" rel="noopener">이투데이 「김이탁 국토부 차관 “공공기관 이전계획 내년 상반기 확정”」 (2026-12-24)</a> · <a href="https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747300" target="_blank" rel="noopener">KBS 1라디오 전격시사 인터뷰 (2026-12-24)</a></td>
+            <td>2026-12-25</td>
+          </tr>
+          <tr>
+            <td>취득세 감면 면적 구간·추징·적용기한 2028-12-31 (제81조 제3항), 대상자(이전공공기관 임직원·이전 공무원)</td>
+            <td><a href="https://www.law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1000175727" target="_blank" rel="noopener">국가법령정보센터 지방세특례제한법 제81조 (법률 제21738호, 시행 2026-06-02)</a></td>
+            <td>2026-12-25</td>
+          </tr>
+          <tr>
+            <td>최소납부세제 — 면제 대상이라도 산출 취득세 200만원 초과 시 감면율 85% (제177조의2 제1항)</td>
+            <td><a href="https://www.law.go.kr/LSW/lsLinkProc.do?chrClsCd=010202&amp;joNo=017702000&amp;lsNm=%EC%A7%80%EB%B0%A9%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&amp;mode=10" target="_blank" rel="noopener">국가법령정보센터 지방세특례제한법 제177조의2</a></td>
+            <td>2026-12-25</td>
+          </tr>
+          <tr>
+            <td>1주택 유상취득 취득세율 — 6억원 이하 1%, 6억 초과 9억 이하 (가액×2/3−3)%, 9억 초과 3%</td>
+            <td><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1031175317" target="_blank" rel="noopener">국가법령정보센터 지방세법 제11조 (법률 제21308호, 시행 2026-07-01)</a></td>
+            <td>2026-12-25</td>
+          </tr>
+          <tr>
+            <td>권역별 배치(세종 27·대전 19·충북 16·충남 12·전남광주 16·대구 8·경북 12·부산 14·울산 12·경남 6·전북 15·강원 18·제주 1)</td>
+            <td><a href="https://www.korea.kr/briefing/policyBriefingView.do?newsId=156795115" target="_blank" rel="noopener">대한민국 정책브리핑 브리핑 원문 (2026-12-23)</a> · <a href="https://www.yna.co.kr/view/AKR20261223050651001" target="_blank" rel="noopener">연합뉴스 (2026-12-23)</a></td>
+            <td>2026-12-25</td>
+          </tr>
+          <tr>
+            <td>신청·확인 창구</td>
+            <td><a href="https://www.molit.go.kr/" target="_blank" rel="noopener">국토교통부</a> · 소속 기관 인사·총무 · <a href="https://www.wetax.go.kr/" target="_blank" rel="noopener">위택스</a></td>
+            <td>2026-12-25</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin:26px 0 10px;font-size:16px;font-weight:760">확정 · 예정 구분</h3>
+    <div class="status-wrap">
+      <table class="status-tbl">
+        <thead><tr><th>항목</th><th>상태</th><th>내용</th></tr></thead>
+        <tbody>
+          <tr><td>이주수당 월 20만원(2년)</td><td><span class="ok">발표 확정</span></td><td>1차와 동일, 24개월 480만원</td></tr>
+          <tr><td>조기이전수당 가족 월 50만 / 단독 월 25만(2년)</td><td><span class="ok">발표 확정</span></td><td>금액은 확정. ‘조기’ 기준 시점은 미정</td></tr>
+          <tr><td>원거리 이전수당 월 20만 / 월 10만(2년)</td><td><span class="ok">발표 확정</span></td><td>금액 확정. 충남·경북·울산·부산·대구·경남 등 세부 권역 미명시</td></tr>
+          <tr><td>이사비 최대 350만원(실비)</td><td><span class="ok">발표 확정</span></td><td>1차 150만원에서 증액</td></tr>
+          <tr><td>취득세 감면 구간(85㎡ 이하 면제·102㎡ 75%·135㎡ 62.5%)</td><td><span class="ok">현행 법제 + 발표</span></td><td>지방세특례제한법 제81조 제3항과 동일, 2028-12-31까지. 2차 이전기관 적용은 고시·법령 정비에 따름</td></tr>
+          <tr><td>조기 이전 기준 시점</td><td><span class="pend">예정 · 기관 확인</span></td><td>기관별 이전계획 2027년 상반기 확정 예정(지방시대위원회 심의)</td></tr>
+          <tr><td>원거리수당 세부 권역</td><td><span class="pend">미명시</span></td><td>충남·경북·울산·부산·대구·경남 → 기관 안내 확인</td></tr>
+          <tr><td>지급 시점·신청 창구</td><td><span class="pend">기관 공지</span></td><td>2027년 하반기 이전 착수. 임차 청사 기관은 즉시 이전 준비</td></tr>
+          <tr><td>아파트 특별공급</td><td><span class="ok">제외 확인</span></td><td>이번 대책에서 제외(현재 검토 안 함)</td></tr>
+          <tr><td>정주여건 개선방안</td><td><span class="pend">예정</span></td><td>2027년 1분기 후속 발표 예정(지원책은 2027년 상반기)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ── 면책 ──────────────────────────────── -->
+  <section class="sec" id="notice">
+    <div class="disclaimer">
+      <b>알려 둡니다 — 국토교통부·소속 기관의 공식 서비스가 아닌 참고용 계산 도구이며, 지급을 보장하지 않아요.</b>
+      <ul>
+        <li>이 도구는 정부·국토교통부·소속 기관의 공식 서비스가 아닌 <b>참고용</b>이에요. 실제 지급 여부·금액·시점·신청 창구는 <b>소속 기관 인사·총무 공지</b>와 국토교통부 안내를 확인하세요.</li>
+        <li>기준은 <b>2026-12-23 국토교통부 「제2차 공공기관 지방이전 계획」 보도자료·관계부처 합동브리핑</b>, <b>2026-12-24 국토교통부 1차관 인터뷰</b>, <b>지방세특례제한법 제81조·제177조의2</b>, <b>지방세법 제11조</b>와 2026-12-25까지 확인한 보도예요.</li>
+        <li><b>아직 확정되지 않은 항목</b> — ① 조기 이전수당의 ‘조기’ 기준 시점(기관별 이전계획 2027년 상반기 확정 예정), ② 원거리수당 세부 권역(충남·경북·울산·부산·대구·경남 미명시), ③ 지급 시점·신청 창구, ④ 2차 이전기관의 취득세 감면 적용 근거(이전공공기관 고시·법령 정비), ⑤ 정주여건 개선방안(2027년 1분기).</li>
+        <li><b>계산의 단순화</b> — 이주·조기·원거리 수당은 발표 금액을 24개월로 단순 합산했어요(월할 계산·중도 이탈·세금·지급 정지 등은 반영하지 않음). 이사비는 입력한 실비와 350만원 중 작은 값으로 계산했어요.</li>
+        <li><b>취득세는 간이 추정</b> — 1주택 유상취득 표준세율과 면적별 감면율(최소납부세제 반영)로 계산한 예상치예요. 지방교육세·농어촌특별세, 다주택·조정대상지역 중과, 지자체 조례·감면 요건은 반영하지 않았어요. 실제 세액은 위택스·관할 지자체에서 확인하세요.</li>
+        <li>아파트 등 <b>주택 특별공급은 이번 대책에서 제외</b>됐어요. 이 도구의 결과를 특별공급 자격으로 해석하지 마세요.</li>
+        <li>입력값은 브라우저 안에서만 계산해요. 서버 전송·회원가입·쿠키·분석 도구가 없어요. <b>체크리스트만</b> 이 브라우저의 로컬 저장소(localStorage)에 저장돼요.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand"><b>이전수당 · RELOCATE BENEFIT</b><span>딸깍공방(Pickteller Labs) 무료 도구</span></div>
+    <div class="foot-links">
+      <a href="https://pickteller.com/" target="_blank" rel="noopener">딸깍공방 전체 도구</a>
+      <a href="https://exit.pickteller.com/" target="_blank" rel="noopener">퇴사나침반 — 배우자 실업급여</a>
+      <a href="https://jeonse.pickteller.com/" target="_blank" rel="noopener">전세문턱 — 버팀목 전세대출</a>
+      <a href="https://rental.pickteller.com/" target="_blank" rel="noopener">보편문턱 — 공공임대</a>
+      <a href="https://tax.pickteller.com/" target="_blank" rel="noopener">환급시계 — 세금·연말정산</a>
+      <a href="https://www.molit.go.kr/" target="_blank" rel="noopener">국토교통부</a>
+      <a href="https://www.korea.kr/" target="_blank" rel="noopener">대한민국 정책브리핑</a>
+      <a href="https://www.law.go.kr/" target="_blank" rel="noopener">국가법령정보센터</a>
+    </div>
+    <!--PF_FAMILY-->
+    <p class="foot-fine">© 2026 이전수당(Pickteller Labs). 국토교통부·소속 기관의 공식 서비스가 아닌 <b>참고용 계산 도구</b>입니다. 2026-12-23 국토교통부 「제2차 공공기관 지방이전 계획」 보도자료 · 관계부처 합동브리핑 · 국토교통부 1차관 인터뷰(2026-12-24) · 지방세특례제한법 제81조·제177조의2 · 지방세법 제11조 기준 · 출처 확인일 2026-12-25 · 입력값은 서버로 전송되지 않습니다.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!--PF_MATE-->
+
+__PF_MOTION__
+<script>
+__APP_JS__
+</script>
+</body>
+</html>

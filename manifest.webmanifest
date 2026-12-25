@@ -1,0 +1,21 @@
+{
+  "name": "이전수당 — 제2차 공공기관 지방이전 정착지원 계산기",
+  "short_name": "이전수당",
+  "description": "이전 권역·이사 형태·이사비 3개만 고르면 이주·조기·원거리 수당의 24개월 누적과 이사비 350만원 상한, 지방 주택 취득세 감면을 계산합니다. 입력값은 서버로 전송되지 않습니다.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#F4F2EC",
+  "theme_color": "#0B2B22",
+  "categories": ["finance", "utilities", "lifestyle"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
