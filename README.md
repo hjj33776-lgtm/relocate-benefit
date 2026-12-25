@@ -1,8 +1,8 @@
 # 이전수당 — RELOCATE BENEFIT
 
 > 제2차 공공기관 지방이전 정착지원 계산기 · 딸깍공방(Pickteller Labs) 무료 웹도구 **P30**
-> 라이브(단독 GitHub Pages): https://hjj33776-lgtm.github.io/relocate-benefit/
-> 2026-12-25: 제작·1차 출처 재검증·자체 전수 감수·단독 배포. 도메인(`move.pickteller.com`)·허브 21번째 카드·패밀리 바 22칩 동기화는 대표님 승인 뒤 다음 단계.
+> 라이브(커스텀 도메인): https://move.pickteller.com/
+> 2026-12-25: 제작·1차 출처 재검증·자체 전수 감수·단독 배포 → 같은 날 도메인(`move.pickteller.com`)·허브 21번째 카드·패밀리 바 22칩 동기화 완료.
 
 ## 무엇을 하나
 
@@ -21,7 +21,7 @@
 | 파일 | 설명 |
 |---|---|
 | `index.src.html` | 원본 HTML(자리표시자: `__SITE_URL__`·`__APP_CSS__`·`__APP_JS__`·`__PF_MATE_CSS__`·`__PF_MOTION__`·`<!--PF_MATE-->`·`<!--PF_BRAND_MARK-->`·`<!--PF_FAMILY-->`) |
-| `build.py` | `index.src.html` + `assets/app.css`·`app.js` + `pf_mate` + `brand_marks` → `index.html`, `favicon.svg`, `manifest.webmanifest`, `robots.txt`, `sitemap.xml`, `.nojekyll` |
+| `build.py` | `index.src.html` + `assets/app.css`·`app.js` + `pf_mate` + `brand_marks` → `index.html`, `favicon.svg`, `manifest.webmanifest`, `robots.txt`, `sitemap.xml`, `CNAME`, `.nojekyll` |
 | `assets/app.css` | 디자인 시스템(웜 페이퍼 + 딥 그린 + 앰버), `color-scheme: light` 강제 + 다크모드 방어, 인쇄 A4 |
 | `assets/app.js` | 계산 엔진 `window.RelocateBenefit` (calc/acq/acqRate/shareText) + 렌더·입력·체크리스트(localStorage) |
 | `assets/og.png` · `icon-*.png` · `apple-touch-icon.png` | `tools/make_icons.py` 생성 |

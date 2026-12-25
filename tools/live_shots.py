@@ -46,6 +46,7 @@ def main() -> int:
         goto(pg)
         pg.wait_for_timeout(1300)
         pg.screenshot(path=str(SHOTS / "shot_live_pc_top.png"))
+        pg.screenshot(path=str(SHOTS / "shot_move_domain_pc.png"))
         print("pc_top", pg.title(), "scrollWidth", pg.evaluate("document.documentElement.scrollWidth"), "errs", errs[:2])
         ctx.close()
 
@@ -86,6 +87,7 @@ def main() -> int:
         goto(pg)
         pg.wait_for_timeout(1200)
         pg.screenshot(path=str(SHOTS / "shot_live_mobile_390.png"))
+        pg.screenshot(path=str(SHOTS / "shot_move_mobile_390.png"))
         print("mobile", pg.evaluate("document.documentElement.scrollWidth"), "errs", errs[:2])
         ctx.close()
 
