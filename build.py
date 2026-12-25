@@ -14,8 +14,8 @@ sys.path.insert(0, str(ROOT.parent))
 import pf_mate as M  # noqa: E402
 from brand_marks import mark  # noqa: E402
 
-# 단독 GitHub Pages(프로젝트 사이트). 도메인 연결(move.pickteller.com)은 대표님 승인 뒤 SITE_URL 교체.
-SITE_URL = "https://hjj33776-lgtm.github.io/relocate-benefit/"
+# 커스텀 도메인(move.pickteller.com) — 카페24 CNAME + GitHub Pages custom domain + Enforce HTTPS.
+SITE_URL = "https://move.pickteller.com/"
 HERE = "relocate"
 
 # 딸깍공방 패밀리 바 22칩(기존 20개 도구 + 이전수당 + 허브).
@@ -40,7 +40,7 @@ TOOLS = [
     ("customs", "직구통관체크", "customs", "CUSTOMS PASS"),
     ("rental", "보편문턱", "rental", "RENTAL THRESHOLD"),
     ("alba", "알바보험돋보기", "alba", "ALBA INSURANCE"),
-    ("relocate", "이전수당", "relocate", "RELOCATE BENEFIT"),
+    ("relocate", "이전수당", "move", "RELOCATE BENEFIT"),
     ("hub", "딸깍공방", "pickteller.com", "PICKTELLER LAB"),
 ]
 
@@ -117,6 +117,7 @@ def main() -> int:
         '    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>\n</urlset>\n',
         encoding="utf-8")
     (ROOT / ".nojekyll").write_text("", encoding="utf-8")
+    (ROOT / "CNAME").write_text("move.pickteller.com\n", encoding="utf-8")
 
     manifest = (
         '{\n'

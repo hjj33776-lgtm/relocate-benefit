@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hjj33776-lgtm.github.io/relocate-benefit/sitemap.xml
+Sitemap: https://move.pickteller.com/sitemap.xml

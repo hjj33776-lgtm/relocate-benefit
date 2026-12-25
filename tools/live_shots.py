@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""라이브(https://hjj33776-lgtm.github.io/relocate-benefit/) 필수 스크린샷 4장 + 전체 결과.
+"""라이브(https://move.pickteller.com/) 필수 스크린샷 4장 + 전체 결과.
 
   screenshots/shot_live_pc_top.png      1280×800 상단
   screenshots/shot_live_pc_result.png   1280×900 최대값 결과(취득세 펼침)
@@ -18,7 +18,7 @@ from playwright.sync_api import sync_playwright  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SHOTS = ROOT / "screenshots"
-URL = "https://hjj33776-lgtm.github.io/relocate-benefit/"
+URL = "https://move.pickteller.com/"
 
 
 def goto(pg):

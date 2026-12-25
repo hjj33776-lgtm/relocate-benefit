@@ -3,7 +3,7 @@
 
 사용:
   python3 work/venture/relocate_benefit/verify.py                  # 로컬 (index.html + 로컬 서버)
-  python3 work/venture/relocate_benefit/verify.py --live           # https://hjj33776-lgtm.github.io/relocate-benefit/
+  python3 work/venture/relocate_benefit/verify.py --live           # https://move.pickteller.com/
   python3 work/venture/relocate_benefit/verify.py --live <URL>
 """
 from __future__ import annotations
@@ -28,7 +28,7 @@ from playwright.sync_api import sync_playwright  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent
 PORT = 8981
-LIVE = "https://hjj33776-lgtm.github.io/relocate-benefit/"
+LIVE = "https://move.pickteller.com/"
 SITE_URL = LIVE
 SHOTS = ROOT / "screenshots"
 
@@ -203,6 +203,8 @@ def static_checks(html: str, rep: Report):
 
     # 동기화된 자산·설정
     rep.check((ROOT / ".nojekyll").exists(), "정적: .nojekyll")
+    rep.check((ROOT / "CNAME").exists() and (ROOT / "CNAME").read_text(encoding="utf-8").strip() == "move.pickteller.com",
+              "정적: CNAME = move.pickteller.com")
     rob = (ROOT / "robots.txt").read_text(encoding="utf-8")
     rep.check("Sitemap: " + SITE_URL + "sitemap.xml" in rob, "정적: robots sitemap")
     sm = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
