@@ -18,7 +18,7 @@ from brand_marks import mark  # noqa: E402
 SITE_URL = "https://move.pickteller.com/"
 HERE = "relocate"
 
-# 딸깍공방 패밀리 바 22칩(기존 20개 도구 + 이전수당 + 허브).
+# 딸깍공방 패밀리 바 23칩(기존 20개 도구 + 이전수당 + 임플란트 문턱 + 허브).
 TOOLS = [
     ("tax", "환급시계", "tax", "TAXCLOCK"),
     ("forms", "서식자판기", "forms", "FORMS"),
@@ -41,6 +41,7 @@ TOOLS = [
     ("rental", "보편문턱", "rental", "RENTAL THRESHOLD"),
     ("alba", "알바보험돋보기", "alba", "ALBA INSURANCE"),
     ("relocate", "이전수당", "move", "RELOCATE BENEFIT"),
+    ("implant", "임플란트 문턱", "implant", "IMPLANT GATE"),
     ("hub", "딸깍공방", "pickteller.com", "PICKTELLER LAB"),
 ]
 

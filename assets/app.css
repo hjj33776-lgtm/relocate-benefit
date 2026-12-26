@@ -373,7 +373,6 @@ input[type=number]{-moz-appearance:textfield;appearance:textfield}
   max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pf-txt i{font-style:normal;font-size:9px;color:#8EA89B;letter-spacing:.045em;
   text-transform:uppercase;display:block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-/* 22칩(기존 20개 + 이전수당 + 허브): 20개 도구는 꽉 차고, 마지막 줄은 이전수당(2칸)+허브(2·3칸)가 나눠 채워 외톨이 칩 0 */
 .pf-tool.is-here{border-color:rgba(242,200,121,.7);background:rgba(242,200,121,.14);box-shadow:inset 0 0 0 1px rgba(242,200,121,.2)}
 .pf-tool.is-here .pf-txt{align-items:flex-start}
 .pf-tool.is-hub .pf-txt{align-items:flex-start}
@@ -381,8 +380,6 @@ input[type=number]{-moz-appearance:textfield;appearance:textfield}
 @media (max-width:767px){.pf-family{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:768px){.pf-family{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (min-width:1000px){.pf-family{grid-template-columns:repeat(5,minmax(0,1fr))}}
-@media (min-width:768px) and (max-width:999px){.pf-family>.pf-tool:nth-last-child(2){grid-column:span 2!important;justify-content:center!important}.pf-family>.pf-tool:last-child{grid-column:span 2!important;justify-content:center!important}}
-@media (min-width:1000px){.pf-family>.pf-tool:nth-last-child(2){grid-column:span 2!important;justify-content:center!important}.pf-family>.pf-tool:last-child{grid-column:span 3!important;justify-content:center!important}}
 @media (max-width:380px){.pf-family{gap:6px}.pf-tool{padding:8px 7px;gap:6px}
   .pf-mark svg{width:24px;height:24px}.pf-txt b{font-size:11.4px}.pf-txt i{font-size:8.4px}}
 
@@ -528,3 +525,9 @@ input[type=number]{-moz-appearance:textfield;appearance:textfield}
   .bar-track{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   a{color:#14231E;text-decoration:none}
 }
+
+/* ── 패밀리 바 23칩(22개 도구 + 허브) ── */
+/* 23칩: 22개 도구는 2·5열에 꽉 차고, 4·5열 마지막 줄은 이전수당(2칸)·임플란트 문턱(1칸)·허브(1·2칸)가 나눠 채운다 */
+@media (max-width:767px){.pf-family>.pf-tool:last-child{grid-column:1/-1!important;justify-content:center!important}}
+@media (min-width:768px) and (max-width:999px){.pf-family>.pf-tool:nth-last-child(3){grid-column:span 2!important;justify-content:center!important}.pf-family>.pf-tool:nth-last-child(2){grid-column:span 1!important;justify-content:center!important}.pf-family>.pf-tool:last-child:nth-child(odd){grid-column:span 1!important;justify-content:center!important}}
+@media (min-width:1000px){.pf-family>.pf-tool:nth-last-child(3){grid-column:span 2!important;justify-content:center!important}.pf-family>.pf-tool:nth-last-child(2){grid-column:span 1!important;justify-content:center!important}.pf-family>.pf-tool:last-child:nth-child(odd){grid-column:span 2!important;justify-content:center!important}}

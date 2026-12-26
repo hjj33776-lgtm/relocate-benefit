@@ -131,15 +131,15 @@ def static_checks(html: str, rep: Report):
     rep.check('rel="manifest" href="manifest.webmanifest"' in html, "정적: manifest 링크")
     rep.check('assets/favicon.svg' in html and 'apple-touch-icon' in html, "정적: 파비콘·애플 아이콘")
 
-    # 패밀리 바 22칩
+    # 패밀리 바 23칩
     nav = html[html.find('<nav class="pf-family"'):]
     nav = nav[:nav.find("</nav>")]
     chips = re.findall(r'<a class="pf-tool[^"]*"', nav)
-    rep.check(len(chips) == 22, "정적: 패밀리 바 22칩", str(len(chips)))
+    rep.check(len(chips) == 23, "정적: 패밀리 바 23칩", str(len(chips)))
     rep.check(nav.count('class="pf-tool is-here" aria-current="page" href="./"') == 1, "정적: 현재 도구 is-here 1개")
     rep.check('class="pf-tool is-hub"' in nav and "https://pickteller.com/" in nav, "정적: 허브 칩 is-hub")
     for sub in ("tax", "forms", "quote", "payout", "seller", "homeshop", "care", "stay", "pension", "chairstack",
-                "benefit", "saju", "vitals", "imo", "exit", "lighthouse", "jeonse", "customs", "rental", "alba"):
+                "benefit", "saju", "vitals", "imo", "exit", "lighthouse", "jeonse", "customs", "rental", "alba", "implant"):
         rep.check(f"https://{sub}.pickteller.com/" in nav, f"정적: 패밀리 링크 {sub}")
 
     # 필수 문구·고지
@@ -529,7 +529,7 @@ def browser_checks(base: str, rep: Report, live: bool):
             ell = q.evaluate("""() => [...document.querySelectorAll('.pf-txt b, .pf-txt i')].filter(e => e.scrollWidth > e.clientWidth + 1).map(e => e.textContent)""")
             rep.check(not ell, f"폭 {w}: 패밀리 칩 말줄임 0", str(ell[:4]))
             tiles = q.evaluate("document.querySelectorAll('.pf-tool').length")
-            rep.check(tiles == 22, f"폭 {w}: 패밀리 칩 22개 렌더", str(tiles))
+            rep.check(tiles == 23, f"폭 {w}: 패밀리 칩 23개 렌더", str(tiles))
             if w in (320, 390, 1280, 1440):
                 q.screenshot(path=str(SHOTS / f"verify_{w}_top.png"))
             c.close()
